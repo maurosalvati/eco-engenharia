@@ -1,0 +1,16 @@
+/* Colores y tipografías de la marca (ECO - branding.pdf). Editar acá para ajustes. */
+:root{
+  --graphite:#202522;
+  --copper:#9A5D3E;
+  --sand:#B6A48D;
+  --stone:#5E625C;      /* Pedra #777B75 escurecida para texto AA */
+  --ivory:#F3F0E9;
+  --ivory-2:#E9E4D8;
+  --line:rgba(32,37,34,.16);
+  --f-display:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-serif:"CMU Serif","Source Serif 4",Georgia,"Times New Roman",serif;
+  --wrap:1180px;
+  --gut:clamp(20px,5vw,56px);
+  color-scheme:light;
+}

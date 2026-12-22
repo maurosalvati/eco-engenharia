@@ -1,0 +1,301 @@
+{
+ "site.name": "ECO — Engenharia, Construção e Obras",
+ "site.tagline": "Confiança que constrói. Controle que entrega.",
+ "site.wa": "5512991717841",
+ "site.wa_fmt": "+55 12 99171-7841",
+ "site.mail": "contato@ecogreenhome.com.br",
+ "site.ig": "https://www.instagram.com/ecogreenhome/",
+ "site.behance": "https://www.behance.net/ecogrearquite",
+ "site.hours": "Segunda a sexta, das 10h às 18h",
+ "site.crea": "CREA 2287842",
+ "site.base": "https://ecogreenhome.com.br/",
+ "site.address": "[COMPLETAR: endereço do escritório]",
+ "site.cta": "Falar sobre minha obra",
+ "cta.eyebrow": "Próximo passo",
+ "cta.h": "Vamos conversar sobre a sua obra?",
+ "cta.p": "Conte o que você quer construir ou reformar. Respondemos com os próximos passos, sem pressão e sem promessa vazia.",
+ "home.title": "ECO | Engenharia, Construção e Obras",
+ "home.desc": "A ECO planeja, coordena e executa obras de alto padrão do projeto à entrega das chaves, com responsáveis claros e acompanhamento próximo.",
+ "home.eyebrow": "Construtora para obras de alto padrão",
+ "home.h1": "Confiança que constrói. Controle que entrega.",
+ "home.lead": "Planejamos, coordenamos e executamos obras do projeto à entrega das chaves, com clareza, rigor e acompanhamento próximo. Você tem a visão. Nós cuidamos da construção.",
+ "home.cap": "Render de projeto",
+ "home.hero_alt": "Render de sala de estar e jantar integradas, com marcenaria em madeira e luz indireta",
+ "home.g_eyebrow": "O que muda quando a obra tem condução",
+ "home.g_h": "Uma obra sob controle, e não só uma obra acontecendo.",
+ "home.g1h": "Responsáveis claros",
+ "home.g1p": "Cada etapa tem alguém que responde por ela. Você sabe com quem falar e quem decide.",
+ "home.g2h": "Acompanhamento real",
+ "home.g2p": "Planejamento atualizado, comunicação constante e registro das decisões, do início à entrega.",
+ "home.g3h": "Decisões com critério",
+ "home.g3p": "Antes de avançar, verificamos. Alterações são avaliadas, comunicadas e incorporadas ao planejamento.",
+ "home.s_eyebrow": "Serviços",
+ "home.s_h": "Do projeto à obra entregue, em uma só condução.",
+ "home.sc_eyebrow": "Como conduzimos",
+ "home.sc_h": "Do projeto à chave, uma etapa de cada vez.",
+ "home.o_eyebrow": "Obras",
+ "home.o_h": "Ambientes que nascem no projeto e chegam à obra.",
+ "home.o_note": "Imagens em render, ilustrativas dos projetos.",
+ "home.quote": "Você tem a visão. Nós cuidamos da construção.",
+ "home.quote_by": "ECO · Engenharia, Construção e Obras",
+ "home.c_eyebrow": "Critério de obra",
+ "home.c_h": "O que verificamos antes de avançar.",
+ "steps": [
+  [
+   "Projeto",
+   "Entendemos o que você quer construir e transformamos em projeto viável, com escopo e viabilidade definidos."
+  ],
+  [
+   "Pré-construção",
+   "Planejamento, cronograma com responsáveis, compatibilização e escolha de materiais antes do primeiro serviço."
+  ],
+  [
+   "Execução",
+   "Obra coordenada, serviços acompanhados e conferência a cada etapa, com você informado."
+  ],
+  [
+   "Entrega das chaves",
+   "Vistoria, correções necessárias e entrega com clareza sobre tudo o que foi executado."
+  ]
+ ],
+ "services": [
+  [
+   "projeto",
+   "Projeto",
+   "Decidir antes de construir",
+   "Concepção, compatibilização e visualização virtual para decidir antes de construir.",
+   "<p>Acompanhamos desde a concepção. Compatibilizamos disciplinas, definimos materiais e etapas e damos visão do resultado com projeto virtual, para você acompanhar cada fase antes de ela existir na obra.</p><ul><li>Estudo e concepção do projeto</li><li>Compatibilização e definições de execução</li><li>Visualização em render e passeio virtual</li></ul>"
+  ],
+  [
+   "construcao",
+   "Construção",
+   "Obras sob medida, do alicerce à chave",
+   "Obras sob medida, planejadas e executadas com acompanhamento próximo até a chave.",
+   "<p>Planejamos, coordenamos e executamos a obra completa. Cada serviço é acompanhado e conferido, e as decisões ficam registradas para que você tenha clareza sobre o andamento.</p><ul><li>Construção residencial e comercial de alto padrão</li><li>Planejamento de prazos e responsáveis por etapa</li><li>Vistoria e entrega das chaves</li></ul>"
+  ],
+  [
+   "reforma",
+   "Reforma",
+   "Reformar sem perder o controle",
+   "Reformas residenciais, comerciais e industriais com foco em prazo e uso de recursos.",
+   "<p>Reformas de casas, lojas, escritórios e complexos industriais, com foco em otimizar recursos e reduzir custos. Em reforma, o que está escondido pesa tanto quanto o que aparece, e é conferido antes de fechar.</p>"
+  ],
+  [
+   "administracao",
+   "Administração de obras",
+   "Gestão para quem já tem projeto",
+   "Da viabilidade à entrega final, para quem já tem projeto e precisa de gestão.",
+   "<p>Administração de obras civis, do estudo de viabilidade ao acompanhamento, com suporte técnico em licitações, contratações e entrega final.</p><p>Aplicável a indústrias, edificações educacionais, varejo, shoppings, hotéis, hospitais, centros de distribuição e loteamentos.</p>"
+  ]
+ ],
+ "serv.title": "Serviços | ECO Engenharia, Construção e Obras",
+ "serv.desc": "Projeto, construção, reforma e administração de obras para residências, comércios e empreendimentos, com responsáveis claros e acompanhamento do início à entrega.",
+ "serv.h1": "Tudo o que uma obra precisa, com um único responsável.",
+ "serv.lead": "Atuamos em quatro frentes. Em todas, o método é o mesmo: planejar, coordenar, conferir e entregar com clareza.",
+ "serv.faq_eyebrow": "Perguntas frequentes",
+ "serv.faq_h": "Antes de contratar uma construtora.",
+ "faq": [
+  [
+   "Quem coordena toda a obra?",
+   "Cada obra tem responsáveis claros por etapa. Você sabe quem responde pelo planejamento, pela execução e pelas decisões, e tem um interlocutor para cada dúvida."
+  ],
+  [
+   "Como acompanho o andamento?",
+   "Com comunicação constante e planejamento atualizado. A ideia é você saber o que foi feito, o que será feito a seguir e quais decisões dependem de você."
+  ],
+  [
+   "O que acontece quando o projeto precisa mudar durante a obra?",
+   "Toda alteração é avaliada antes de ser executada: impacto no orçamento, no cronograma e em etapas já feitas. Só depois ela entra no planejamento."
+  ],
+  [
+   "A ECO atende reformas e obras comerciais?",
+   "Sim. Atuamos em construção, reforma e administração de obras para residências, comércios e empreendimentos."
+  ],
+  [
+   "Como começo uma conversa?",
+   "Pelo formulário da página de contato ou direto no WhatsApp. Atendemos de segunda a sexta, das 10h às 18h."
+  ]
+ ],
+ "como.title": "Como trabalhamos | ECO Engenharia, Construção e Obras",
+ "como.desc": "O método da ECO: projeto, pré-construção, execução e entrega das chaves, com planejamento atualizado, responsáveis claros e decisões com critério.",
+ "como.h1": "Mostrar que a obra está sob controle.",
+ "como.lead": "Não basta a obra estar acontecendo. Por trás de cada avanço existe método, critério e alguém responsável.",
+ "como.e1": "Etapas",
+ "como.h_steps": "Do projeto à chave.",
+ "como.e2": "Controle",
+ "como.h2": "Ter planilha não é o mesmo que ter controle.",
+ "como.p2": "Controle de obra é saber o que está acontecendo e o que precisa acontecer a seguir. Estes são os quatro sinais que usamos para saber se ele existe:",
+ "como.sinais": [
+  [
+   "Planejamento atualizado.",
+   "As próximas etapas estão definidas."
+  ],
+  [
+   "Responsabilidades claras.",
+   "Cada atividade tem acompanhamento."
+  ],
+  [
+   "Comunicação constante.",
+   "Você sabe como a obra está avançando."
+  ],
+  [
+   "Decisões bem conduzidas.",
+   "Problemas são avaliados e tratados com critério."
+  ]
+ ],
+ "como.e3": "Nossa forma de decidir",
+ "como.h3": "Situação real, critério, solução, conversa.",
+ "como.d1h": "Antes de avançar, verificamos.",
+ "como.d1p": "Cada etapa só começa depois de conferirmos o que a anterior deixou pronto. Isso evita retrabalho e protege prazo e orçamento.",
+ "como.d2h": "Imprevistos são comunicados.",
+ "como.d2p": "Nenhuma obra está livre deles. Tratamos com transparência, avaliamos as alternativas, explicamos o impacto e definimos o próximo passo.",
+ "obras.title": "Obras | ECO Engenharia, Construção e Obras",
+ "obras.desc": "Galeria de projetos da ECO em render: salas, dormitórios e ambientes compactos pensados com marcenaria, iluminação e materiais definidos antes da obra.",
+ "obras.h1": "Arquitetura com ordem, proporção e respiro.",
+ "obras.lead": "Ambientes de projetos em desenvolvimento, apresentados em render. O portfólio completo de projetos entregues está no Behance.",
+ "obras.g1e": "Salas e jantar",
+ "obras.g1h": "Estar integrado, luz embutida, madeira.",
+ "obras.g2e": "Dormitórios",
+ "obras.g2h": "Descanso com acabamento decidido no projeto.",
+ "obras.g3e": "Ambientes compactos",
+ "obras.g3h": "Quartos pequenos, uso inteligente.",
+ "obras.note": "Todas as imagens desta página são renders ilustrativos. O resultado final depende do projeto aprovado e da execução em obra. [COMPLETAR: nome, local e foto real de cada projeto entregue]",
+ "obras.cta_h": "Quer ver o seu projeto assim?",
+ "obras.cta_p": "Conte o que você pretende construir. Avaliamos a viabilidade e explicamos como conduziríamos cada etapa.",
+ "sobre.title": "Sobre a ECO | Engenharia, Construção e Obras",
+ "sobre.desc": "Conheça a ECO: propósito, visão, missão, valores e a equipe que conduz cada obra, do projeto à entrega das chaves.",
+ "sobre.h1": "Construindo mais que sonhos. Construindo valores.",
+ "sobre.lead": "A ECO integra projeto, gestão, execução e entrega, com responsáveis claros, acompanhamento real e decisões orientadas ao resultado.",
+ "sobre.pur": "Transformar visões em espaços construídos, trazendo segurança e tranquilidade para quem decide investir em uma obra.",
+ "sobre.vis": "Ser referência em construção de alto padrão, reconhecida pela responsabilidade com que conduz cada projeto até a entrega.",
+ "sobre.mis": "Planejar, coordenar e executar obras do projeto à entrega das chaves, com clareza, rigor e acompanhamento próximo.",
+ "sobre.v_e": "Valores",
+ "sobre.v_h": "O que sustenta cada decisão.",
+ "values": [
+  [
+   "Responsabilidade",
+   "Assumimos cada decisão, prazo e entrega com compromisso real."
+  ],
+  [
+   "Ética",
+   "Agimos com respeito, honestidade e coerência."
+  ],
+  [
+   "Confiança",
+   "Construímos segurança com clareza, presença, transparência e cumprimento do que foi acordado."
+  ],
+  [
+   "Rigor técnico",
+   "Cuidamos do planejamento, dos processos e dos detalhes que garantem uma entrega bem executada."
+  ]
+ ],
+ "sobre.t_e": "Equipe",
+ "sobre.t_h": "Quem conduz a sua obra.",
+ "team": [
+  [
+   "Adriana Nagy",
+   "Proprietária"
+  ],
+  [
+   "Samuel Brandon Lee",
+   "Engenheiro Civil"
+  ],
+  [
+   "André Felipe",
+   "Técnico em Edificações e Projetista"
+  ],
+  [
+   "Fillipe Pegorer",
+   "Técnico em Edificações"
+  ],
+  [
+   "Ricardo Costa",
+   "Mestre de Obras"
+  ],
+  [
+   "Emerson Canela",
+   "Consultor Técnico"
+  ]
+ ],
+ "sobre.o_e": "Nosso escritório",
+ "sobre.o_h": "Um projeto próprio, construído com a mesma condução.",
+ "sobre.o_p1": "O escritório da ECO foi construído com soluções de reaproveitamento, como tijolo de plástico reciclado, deck de madeira plástica, eucalipto tratado, telhado verde, jardim preservado, piso vinílico e um container de 40 pés High Cube.",
+ "sobre.o_p2": "O projeto comercial foi reconhecido em 1º lugar na categoria Construções Sustentáveis do Prêmio Consciência Ambiental 2023.",
+ "crit.title": "Critério de obra | ECO Engenharia, Construção e Obras",
+ "crit.desc": "Artigos da ECO sobre controle de obra, cronograma, imprevistos, iluminação, marcenaria e entrega das chaves.",
+ "crit.h1": "O que verificamos antes de avançar.",
+ "crit.lead": "Decisões de obra explicadas sem complicar. Os mesmos temas que publicamos no Instagram, com mais espaço.",
+ "posts": [
+  [
+   "2026-12-18",
+   "movel-sob-medida",
+   "Móvel sob medida: medida de quem?",
+   "A medida final do móvel planejado é conferida na obra, com paredes, pisos e revestimentos prontos. Por isso a marcenaria entra no cronograma no momento certo.",
+   "<p>O projeto define o desenho, os materiais e a função. Mas a medida final é conferida na obra, com paredes, pisos e revestimentos prontos. É ali que o móvel precisa encaixar.</p><p>Por isso a marcenaria entra no cronograma no momento certo, e não antes.</p>",
+   "Você já teve um móvel planejado que precisou de ajuste na instalação?"
+  ],
+  [
+   "2026-12-16",
+   "o-que-nao-aparece-na-foto",
+   "Nem tudo o que faz uma obra bem executada aparece na foto",
+   "Encaixes, alinhamentos, instalações, impermeabilização e compatibilização pedem atenção durante a execução, mesmo quando ficam escondidos depois.",
+   "<p>Encaixes, alinhamentos, instalações, impermeabilização e compatibilização exigem atenção durante a execução. Muitos ficam escondidos depois que a obra termina. Ainda assim, fazem diferença no desempenho do espaço.</p><p class=\"pull\">Rigor técnico não é cuidar apenas da aparência. É acompanhar o que precisa ser feito, conferir o que foi executado e corrigir o que for necessário.</p>",
+   "Quando você visita uma obra, em que detalhe repara primeiro?"
+  ],
+  [
+   "2026-12-14",
+   "entrega-tranquila",
+   "Uma entrega tranquila não começa no último dia",
+   "A entrega das chaves é um marco, mas é construída em cada decisão ao longo do caminho: pessoas coordenadas, serviços acompanhados, prazos monitorados.",
+   "<p>Ela é resultado de muitas etapas que aconteceram antes: pessoas coordenadas, serviços acompanhados, decisões registradas, prazos monitorados e detalhes conferidos.</p><p>Quando esse trabalho é feito com responsabilidade, o cliente acompanha a evolução da obra com mais clareza e segurança.</p><p>A entrega das chaves é um marco. Mas ela é construída em cada decisão ao longo do caminho.</p>",
+   "O que mais te preocupa quando pensa na entrega das chaves?"
+  ],
+  [
+   "2026-12-11",
+   "luz-do-forro",
+   "A luz do forro se decide antes de o forro existir",
+   "Pontos de luz, perfis embutidos, circuitos e comandos precisam estar definidos antes do fechamento. A iluminação entra no planejamento, não no acabamento.",
+   "<p>Pontos de luz, perfis embutidos, circuitos e comandos precisam estar definidos antes do fechamento. Depois, cada mudança significa abrir, refazer e pintar de novo.</p><p class=\"pull\">Por isso a iluminação entra no planejamento, não no acabamento.</p>",
+   "Na sua obra, a iluminação foi definida antes ou depois do forro?"
+  ],
+  [
+   "2026-12-09",
+   "planilha-nao-e-controle",
+   "Ter planilha não é o mesmo que ter controle",
+   "Controle de obra é saber o que está acontecendo e o que precisa acontecer a seguir. Quatro sinais para reconhecer se ele existe na sua obra.",
+   "<p>Controle de obra é saber o que está acontecendo e o que precisa acontecer a seguir. Observe estes quatro sinais:</p><ol><li><b>Planejamento atualizado:</b> as próximas etapas estão definidas.</li><li><b>Responsabilidades claras:</b> cada atividade tem acompanhamento.</li><li><b>Comunicação constante:</b> você sabe como a obra está avançando.</li><li><b>Decisões bem conduzidas:</b> os problemas são avaliados e tratados com critério.</li></ol><p class=\"pull\">Controle é transformar informação em decisão.</p>",
+   "Qual desses sinais você já reconhece na sua obra?"
+  ],
+  [
+   "2026-12-07",
+   "sua-obra-nao-deveria-ocupar-sua-cabeca",
+   "Sua obra não deveria ocupar a sua cabeça todos os dias",
+   "Construir exige decisões, mas você não precisa assumir sozinho a gestão de cada etapa. Uma construtora precisa coordenar, esclarecer e assumir responsabilidades.",
+   "<p>Construir exige decisões. Mas isso não significa que você precise assumir sozinho a gestão de cada etapa.</p><p>Cobrar fornecedores, acompanhar cronogramas, resolver conflitos entre serviços e buscar informações o tempo todo não deveria ser o centro da sua rotina.</p><p>Uma construtora precisa oferecer mais do que execução: precisa coordenar o processo, esclarecer dúvidas e assumir responsabilidades.</p><p>Na ECO, trabalhamos para que você tenha clareza sobre o andamento da obra, segurança nas decisões e tranquilidade para acompanhar a evolução do seu projeto.</p><p class=\"pull\">Você tem a visão. Nós cuidamos da construção.</p>",
+   "Vamos conversar sobre o seu projeto?"
+  ],
+  [
+   "2026-12-04",
+   "cronograma-com-responsavel",
+   "Um cronograma só com datas mostra quando. Não mostra como.",
+   "Para ajudar a decidir, o cronograma precisa mostrar quem responde por cada etapa, o que depende do quê e quais decisões estão pendentes.",
+   "<p>Para ajudar a decidir, ele precisa mostrar também:</p><ol><li>Quem é responsável por cada etapa.</li><li>O que depende do quê.</li><li>Quais decisões estão pendentes e até quando.</li><li>Quando foi revisado pela última vez.</li></ol><p class=\"pull\">Data sem responsável vira suposição.</p>",
+   "O seu cronograma mostra quem responde por cada etapa?"
+  ],
+  [
+   "2026-12-02",
+   "imprevistos-de-obra",
+   "Nenhuma obra está livre de imprevistos. Nem as de alto padrão.",
+   "O diferencial está na forma como os imprevistos são identificados, comunicados e resolvidos, com transparência, critério técnico, clareza e agilidade.",
+   "<p>O diferencial está na forma como eles são identificados, comunicados e resolvidos. Uma condução responsável exige:</p><ul><li><b>Transparência</b> para comunicar o que aconteceu.</li><li><b>Critério técnico</b> para avaliar as alternativas.</li><li><b>Clareza</b> para explicar os impactos.</li><li><b>Agilidade</b> para definir os próximos passos.</li></ul><p>O objetivo não é prometer que nada dará errado. É garantir que cada situação seja tratada com responsabilidade.</p>",
+   "Na sua experiência, qual imprevisto mais pesa numa obra?"
+  ]
+ ],
+ "cont.title": "Contato | ECO Engenharia, Construção e Obras",
+ "cont.desc": "Fale com a ECO pelo WhatsApp, e-mail ou formulário. Atendimento de segunda a sexta, das 10h às 18h.",
+ "cont.h1": "Vamos conversar sobre o seu projeto.",
+ "cont.lead": "Conte o que você quer construir ou reformar. Respondemos com clareza sobre os próximos passos.",
+ "cont.hint": "O botão abre o WhatsApp com a sua mensagem pronta. Nada é enviado até você confirmar por lá.",
+ "e404.h1": "Essa página não está na planta.",
+ "e404.lead": "O endereço pode ter mudado. Volte ao início ou fale com a gente."
+}
